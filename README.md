@@ -11,9 +11,7 @@ Right now I'm deepening my Java/Spring Boot work and picking up **React** and **
 | Project | What it is | Stack |
 |---|---|---|
 | **[E-Commerce REST API](https://github.com/native-99/e-commerce)** | Production-style commerce backend: JWT auth & roles, cart, order state machine, inventory, Xendit payment webhooks, Redis caching, rate limiting | Java 21 · Spring Boot 4 · PostgreSQL · Redis · Flyway · Docker |
-| **[Cosmetics E-Commerce](https://github.com/native-99/ecommerce-cosmetic)** | Storefront + Filament admin panel for catalog, brands, and booking transactions, with a public REST API | Laravel · Filament · MySQL |
 | **[Sharing Bill App](https://github.com/native-99/Sharing-Bill-app)** | Subscription-sharing platform — group subscriptions, participants, and per-member billing | Laravel · Filament · MySQL |
-| **[Workshop Booking](https://github.com/native-99/bookeventoffline-app)** | Offline workshop/event booking: instructors, participants, and transactions managed from an admin panel | Laravel · Filament · MySQL |
 | **[Blog API](https://github.com/native-99/Blog-Powered-with-AI)** | Blog service with JWT auth, posts, and nested comments | Java · Spring Boot · Docker |
 
 ---
