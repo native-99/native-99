@@ -1,4 +1,4 @@
-### Hi, I'm Yal 👋
+### Hi, I'm Zainal A. 👋
 
 **Backend Engineer** based in Indonesia. I build web applications with **Laravel** and **Spring Boot** — REST APIs, admin panels, payment and auth flows, and the database design behind them.
 
