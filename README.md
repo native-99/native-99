@@ -117,13 +117,7 @@ I am continuously sharpening my engineering fundamentals while exploring better 
 
 ## 📊 GitHub Activity
 
-<div align="center">
-
-![Zainal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=native-99&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=native-99&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-</div>
+[View my contributions and public repositories on GitHub](https://github.com/native-99)
 
 ---
 
