@@ -8,7 +8,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Zainal_A.-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyn-ad/)
 [![GitHub](https://img.shields.io/badge/GitHub-native--99-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/native-99)
-[![Profile Views](https://komarev.com/ghpvc/?username=native-99&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/native-99)
 
 </div>
 
