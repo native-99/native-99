@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Zainal A.
 
-### Software Engineer · Backend & Full-Stack Developer
+### Software Engineer · Backend-focused
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&lines=Building+reliable+backend+systems;Spring+Boot+%7C+Laravel+%7C+PostgreSQL;React+and+React+Native+in+progress;Turning+ideas+into+production-ready+apps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&lines=Java+%26+Spring+Boot;Laravel+%26+PostgreSQL;React+%26+TypeScript;Learning+by+building+projects)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Zainal_A.-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyn-ad/)
 [![GitHub](https://img.shields.io/badge/GitHub-native--99-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/native-99)
@@ -13,10 +13,10 @@
 
 ## 🚀 About Me
 
-I'm a software engineer from Indonesia focused on building dependable APIs, scalable backend services, and practical full-stack applications.
+I'm a software engineer from Indonesia who builds backend APIs and full-stack projects, primarily with Java/Spring Boot and Laravel.
 
 - 🔧 Building with **Java, Spring Boot, Laravel, PostgreSQL, Redis, and Docker**
-- 🌱 Growing toward **React and React Native** for end-to-end product delivery
+- 🌱 Building frontend projects with **React and TypeScript**
 - 🧠 Currently improving system design, testing, caching, and clean architecture
 - 🤝 Open to backend and full-stack opportunities — remote or Indonesia-based
 
@@ -30,7 +30,7 @@ I'm a software engineer from Indonesia focused on building dependable APIs, scal
 
 ### 🛒 [Ecommerce](https://github.com/native-99/Ecommerce)
 
-A production-style e-commerce REST API built with Spring Boot.
+An e-commerce REST API built with Spring Boot.
 
 **Highlights**
 - JWT authentication and role-based access
@@ -45,15 +45,15 @@ A production-style e-commerce REST API built with Spring Boot.
 
 ### 🎟️ [Tixly](https://github.com/native-99/tixly)
 
-An event ticketing platform designed for oversell-safe checkout.
+A mobile-first event ticketing app for buyers, organizers, and gate staff.
 
 **Highlights**
 - QR-based e-tickets
-- Oversell-safe checkout flow
-- Gate check-in workflow
-- Supabase-backed data and services
+- Ticket holds during checkout
+- QR ticket check-in for gate staff
+- Supabase backend with PostgreSQL and row-level security
 
-**Stack:** `TypeScript` `Supabase` `PL/pgSQL` `HTML` `CSS`
+**Stack:** `React` `TypeScript` `Vite` `Supabase` `PostgreSQL` `Midtrans`
 
 </td>
 </tr>
@@ -84,7 +84,7 @@ I am continuously sharpening my engineering fundamentals while exploring better 
 - Frontend integration
 - Mobile application development
 
-**Next:** `React` `React Native`
+**Next:** `React` `TypeScript`
 
 </td>
 </tr>
